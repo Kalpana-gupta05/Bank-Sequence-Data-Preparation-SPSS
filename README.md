@@ -15,3 +15,9 @@ The dataset contains yearly balance values for customers. Each customer has mult
 IBM SPSS Modeler
 Text-based dataset(.txt)
 
+## Project contents :
+. year_balance.txt dataset
+. bank-data-analysis-spss modeler stream
+. final report 
+. banking-data-analysis PDF+screenshots
+
